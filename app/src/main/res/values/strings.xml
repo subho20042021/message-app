@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">We Chat</string>
+    <string name="web_client_id">1095304855647-p2b821jdi642nte6mriajlcsm52kku3c.apps.googleusercontent.com</string>
+    <string name="login_msg">We\'re excited to have you back, can\'t wait to see what you\'ve been up to since you last logged in.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="signUp_msg">We will sent you a verification mail on your email address.</string>
+</resources>

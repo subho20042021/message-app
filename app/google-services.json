@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1095304855647",
+    "firebase_url": "https://test-1-39e89-default-rtdb.firebaseio.com",
+    "project_id": "test-1-39e89",
+    "storage_bucket": "test-1-39e89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095304855647:android:60f3e827d0acdefd349bea",
+        "android_client_info": {
+          "package_name": "com.example.message_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHqR3Z8sJ0DcDgxM7yOONJsdtImmpCpu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

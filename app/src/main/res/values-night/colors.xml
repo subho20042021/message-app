@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FFFFFFFF</color>
+    <color name="white">#FF000000</color>
+    <color name="grey">#868686</color>
+    <color name="primary_grey">#a7afc8</color>
+    <color name="primary">#405ABD</color>
+    <color name="secondary">#9e71e8</color>
+    <color name="bg_color">#30314d</color>
+    <color name="chat_bg_color">#4B4C67</color>
+    <color name="text_color">#ffffff</color>
+    <color name="btm_nav_color">#3C3D54</color>
+    <color name="btm_nav_tab_unselected_color">#6a6d90</color>
+</resources>
